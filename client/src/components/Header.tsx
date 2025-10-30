@@ -8,10 +8,8 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b bg-background">
       <div className="mx-auto max-w-7xl px-6">
         <div className="flex h-20 items-center justify-between gap-6">
-          <Link href="/">
-            <a className="text-2xl font-bold text-primary hover-elevate active-elevate-2 rounded-md px-3 py-2" data-testid="link-home">
-              EduLearn
-            </a>
+          <Link href="/" className="text-2xl font-bold text-primary hover-elevate active-elevate-2 rounded-md px-3 py-2" data-testid="link-home">
+            EduLearn
           </Link>
 
           <div className="hidden flex-1 max-w-md md:block">

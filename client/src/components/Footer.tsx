@@ -32,20 +32,20 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Categorias</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><Link href="/categoria/tecnologia"><a className="hover:text-foreground transition-colors" data-testid="link-category-tech">Tecnologia</a></Link></li>
-              <li><Link href="/categoria/marketing"><a className="hover:text-foreground transition-colors" data-testid="link-category-marketing">Marketing</a></Link></li>
-              <li><Link href="/categoria/design"><a className="hover:text-foreground transition-colors" data-testid="link-category-design">Design</a></Link></li>
-              <li><Link href="/categoria/negocios"><a className="hover:text-foreground transition-colors" data-testid="link-category-business">Negócios</a></Link></li>
+              <li><Link href="/categoria/tecnologia" className="hover:text-foreground transition-colors" data-testid="link-category-tech">Tecnologia</Link></li>
+              <li><Link href="/categoria/marketing" className="hover:text-foreground transition-colors" data-testid="link-category-marketing">Marketing</Link></li>
+              <li><Link href="/categoria/design" className="hover:text-foreground transition-colors" data-testid="link-category-design">Design</Link></li>
+              <li><Link href="/categoria/negocios" className="hover:text-foreground transition-colors" data-testid="link-category-business">Negócios</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-semibold mb-4">Suporte</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><Link href="/sobre"><a className="hover:text-foreground transition-colors" data-testid="link-about">Sobre Nós</a></Link></li>
-              <li><Link href="/contato"><a className="hover:text-foreground transition-colors" data-testid="link-contact">Contato</a></Link></li>
-              <li><Link href="/ajuda"><a className="hover:text-foreground transition-colors" data-testid="link-help">Central de Ajuda</a></Link></li>
-              <li><Link href="/termos"><a className="hover:text-foreground transition-colors" data-testid="link-terms">Termos de Uso</a></Link></li>
+              <li><Link href="/sobre" className="hover:text-foreground transition-colors" data-testid="link-about">Sobre Nós</Link></li>
+              <li><Link href="/contato" className="hover:text-foreground transition-colors" data-testid="link-contact">Contato</Link></li>
+              <li><Link href="/ajuda" className="hover:text-foreground transition-colors" data-testid="link-help">Central de Ajuda</Link></li>
+              <li><Link href="/termos" className="hover:text-foreground transition-colors" data-testid="link-terms">Termos de Uso</Link></li>
             </ul>
           </div>
 
