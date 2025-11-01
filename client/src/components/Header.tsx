@@ -34,8 +34,10 @@ export default function Header() {
             <Button variant="ghost" size="icon" data-testid="button-cart">
               <ShoppingCart className="h-5 w-5" />
             </Button>
-            <Button variant="default" size="icon" data-testid="button-account">
-              <User className="h-5 w-5" />
+            <Button variant="default" size="icon" asChild data-testid="button-account">
+              <Link href="/entrar">
+                <User className="h-5 w-5" />
+              </Link>
             </Button>
           </nav>
 
