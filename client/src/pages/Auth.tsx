@@ -29,7 +29,7 @@ export default function Auth() {
     });
     
     setTimeout(() => {
-      setLocation("/");
+      setLocation("/dashboard");
     }, 1500);
   };
 
@@ -49,13 +49,12 @@ export default function Auth() {
     
     toast({
       title: "Conta criada!",
-      description: "Sua conta foi criada com sucesso. Faça login para continuar.",
+      description: "Bem-vindo à EduLearn! Redirecionando...",
     });
     
-    setSignupName("");
-    setSignupEmail("");
-    setSignupPassword("");
-    setSignupConfirmPassword("");
+    setTimeout(() => {
+      setLocation("/dashboard");
+    }, 1500);
   };
 
   return (
